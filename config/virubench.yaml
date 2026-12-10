@@ -94,7 +94,7 @@ params:
   miniasm_min_seq_id: 0.95
 
   # --- RAVEN ---
-  raven_min_contig_len: 1000
+  raven_min_contig_len: 600
   raven_min_seq_id: 0.95
 
   # --- HIFIASM ---
