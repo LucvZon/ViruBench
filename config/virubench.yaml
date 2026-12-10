@@ -43,7 +43,7 @@ params:
   threads: 24
 
   # --- UNIVERSAL THRESHOLDS ---
-  min_read_len: 150
+  min_read_len: 300
   min_contig_len: 600
 
   # --- METAFLYE ---
