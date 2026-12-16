@@ -69,7 +69,7 @@ params:
   canu_genome_size: 200k
 
   # --- MYLOASM ---
-  myloasm_min_seq_id: 0.95
+  myloasm_min_seq_id: 95
   myloasm_min_cov: 5
   myloasm_min_overlap: 250
 
